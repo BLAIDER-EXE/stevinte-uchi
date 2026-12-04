@@ -3,12 +3,13 @@ package com.tangu.client;
 import com.tangu.client.module.ModuleManager;
 import com.tangu.client.util.KeybindManager;
 import net.fabricmc.api.ClientModInitializer;
-import net.minecraft.client.MinecraftClient;
+import net.fabricmc.api.EnvType;
+import net.fabricmc.api.Environment;
 
+@Environment(EnvType.CLIENT)
 public class TanguClient implements ClientModInitializer {
 
-    public static final String MOD_ID   = "tangu";
-    public static final String MOD_NAME = "TANGU V2";
+    public static final String MOD_ID = "tangu";
     public static TanguClient INSTANCE;
 
     @Override
@@ -16,6 +17,6 @@ public class TanguClient implements ClientModInitializer {
         INSTANCE = this;
         ModuleManager.init();
         KeybindManager.init();
-        System.out.println("[TANGU V2] Loaded. Play Better. Aim Smarter.");
+        System.out.println("[TANGU V2] Loaded.");
     }
 }
