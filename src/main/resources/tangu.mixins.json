@@ -1,0 +1,15 @@
+{
+  "required": true,
+  "package": "com.tangu.client.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "MixinGameRenderer",
+    "MixinKeyboard",
+    "MixinPlayerEntity",
+    "MixinClientPlayerEntity",
+    "MixinLivingEntity"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "tangu",
+  "version": "${version}",
+  "name": "TANGU V2",
+  "description": "Play Better. Aim Smarter.",
+  "authors": ["BLAIDER"],
+  "contact": {},
+  "license": "MIT",
+  "icon": "assets/tangu/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.tangu.client.TanguClient"]
+  },
+  "mixins": ["tangu.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
